@@ -66,5 +66,12 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<!-- Location permissions for geolocation services -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>This app needs your location to log weather data at your current position.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>This app needs your location to log weather data at your current position.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>This app needs your location to log weather data at your current position.</string>
 </dict>
 </plist>
