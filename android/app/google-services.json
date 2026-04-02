@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1000370442273",
+    "project_id": "geo-weather-logger-app",
+    "storage_bucket": "geo-weather-logger-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000370442273:android:c26a47c862f74ddd971360",
+        "android_client_info": {
+          "package_name": "com.example.geo_weather_logger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0RkLvaJPi5iIh0EdzqxHMlL6cWRSMM4U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
